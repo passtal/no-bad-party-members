@@ -24,9 +24,18 @@ no-bad-party-members/
 ├── README.md          프로젝트 소개와 폴더 구조
 ├── .gitignore         저장소에서 제외할 파일 목록
 ├── .gitattributes     텍스트 파일 줄바꿈을 LF로 통일
-└── assets/            외부 에셋
-    ├── CREDITS.md     에셋 출처와 라이선스
-    └── fonts/         UI 폰트(Pretendard)와 라이선스(OFL.txt)
+├── assets/            외부 에셋
+│   ├── CREDITS.md     에셋 출처와 라이선스
+│   └── fonts/         UI 폰트(Pretendard)와 라이선스(OFL.txt)
+├── data/              게임 데이터 정의
+└── src/
+    ├── core/          규칙 로직 (화면 비의존)
+    ├── hub/           숙소, 원정 편성
+    ├── battle/        턴제 전투 씬과 UI
+    ├── party_ai/      파티원 자아: 규칙 실행, 커서 연출
+    └── modes/         거점 방어, 던전 침략, 자유 탐사
 ```
+
+빈 폴더에는 git이 폴더를 올릴 수 있도록 내용 없는 `.gitkeep` 파일을 둡니다.
 
 폴더와 파일이 추가되면 이 구조를 함께 갱신합니다.
