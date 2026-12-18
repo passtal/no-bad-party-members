@@ -20,8 +20,13 @@
 
 ```
 no-bad-party-members/
-├── README.md     프로젝트 소개와 폴더 구조
-└── .gitignore    저장소에서 제외할 파일 목록
+├── project.godot      Godot 프로젝트 설정
+├── README.md          프로젝트 소개와 폴더 구조
+├── .gitignore         저장소에서 제외할 파일 목록
+├── .gitattributes     텍스트 파일 줄바꿈을 LF로 통일
+└── assets/            외부 에셋
+    ├── CREDITS.md     에셋 출처와 라이선스
+    └── fonts/         UI 폰트(Pretendard)와 라이선스(OFL.txt)
 ```
 
 폴더와 파일이 추가되면 이 구조를 함께 갱신합니다.
