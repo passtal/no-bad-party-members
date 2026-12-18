@@ -32,6 +32,7 @@ no-bad-party-members/
 │   └── fonts/         UI 폰트(Pretendard)와 라이선스(OFL.txt)
 ├── data/              게임 데이터 정의
 ├── src/
+│   ├── main.tscn      시작 씬 (도트 층 + UI 층)
 │   ├── core/          규칙 로직 (화면 비의존)
 │   ├── hub/           숙소, 원정 편성
 │   ├── battle/        턴제 전투 씬과 UI
@@ -39,7 +40,8 @@ no-bad-party-members/
 │   ├── modes/         거점 방어, 던전 침략, 자유 탐사
 │   └── ui/            공용 UI (도트 층 정수 배율 처리)
 └── tests/
-    └── unit/          단위 테스트 (GUT)
+    ├── unit/          단위 테스트 (GUT)
+    └── visual/        화면 검증용 씬 (창 크기별 캡처·검사)
 ```
 
 빈 폴더에는 git이 폴더를 올릴 수 있도록 내용 없는 `.gitkeep` 파일을 둡니다.
