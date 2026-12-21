@@ -25,6 +25,8 @@ no-bad-party-members/
 ├── .gitignore         저장소에서 제외할 파일 목록
 ├── .gitattributes     텍스트 파일 줄바꿈을 LF로 통일
 ├── .gutconfig.json    테스트 프레임워크(GUT) 설정
+├── .github/
+│   └── workflows/     CI: 푸시·PR마다 GUT 테스트 실행
 ├── addons/
 │   └── gut/           테스트 프레임워크 GUT 9.7.1 (MIT, 원본 그대로)
 ├── assets/            외부 에셋
