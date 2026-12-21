@@ -49,3 +49,15 @@ no-bad-party-members/
 빈 폴더에는 git이 폴더를 올릴 수 있도록 내용 없는 `.gitkeep` 파일을 둡니다.
 
 폴더와 파일이 추가되면 이 구조를 함께 갱신합니다.
+
+## 테스트
+
+```bash
+# 리소스 임포트 (처음 한 번, 그리고 에셋·씬·스크립트를 고친 뒤)
+godot --headless --path . --import
+
+# 단위 테스트 (GUT). 모두 통과하면 종료 코드 0, 하나라도 실패하면 1
+godot --headless -d -s --path . addons/gut/gut_cmdln.gd
+```
+
+`godot`은 Godot 4.7.2 실행 파일입니다. main 푸시와 PR마다 GitHub Actions에서도 같은 테스트가 실행됩니다.
